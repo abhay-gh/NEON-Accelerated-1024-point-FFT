@@ -1,0 +1,26 @@
+# Generated Vitis workspace & build outputs
+vitis_ws/
+.metadata/
+RemoteSystemsTempFiles/
+.analytics
+IDE.log
+*.elf
+*.o
+*.d
+*.map
+*.bin
+*.jou
+*.log
+*.str
+
+# Ignore compiled archives everywhere EXCEPT prebuilt libs/
+*.a
+!libs/**/*.a
+
+# OS / editor clutter
+.DS_Store
+*.swp
+*~
+
+/.Xil/
+
